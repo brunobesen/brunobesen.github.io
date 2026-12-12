@@ -2,7 +2,7 @@
 title: "Currículo"
 ---
 
-**Formação Acadêmica:** \
+#Formação Acadêmica: \
 - Médico formado pela Universidade Federal de Santa Catarina em Dezembro de 2009 \
 - Residência Médica em Clínica Médica pela Universidade de São Paulo, concluída em Janeiro de 2012 \
 - Residência Médica em Medicina Intensiva pela Universidade de São Paulo, concluída em Fevereiro de 2015 \
