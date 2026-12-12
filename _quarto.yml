@@ -14,8 +14,8 @@ website:
       # Descomente as linhas abaixo quando preencher os arquivos .yml correspondentes:
       # - ensino.qmd
       # - palestras.qmd
-      # - orientacoes.qmd
-      - cv.qmd
+      - orientacoes.qmd
+      - cv.qmdx
     right:
       - icon: envelope
         href: mailto:brunobesen@gmail.com
