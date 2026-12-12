@@ -36,7 +36,6 @@ Atuo como médico, professor e pesquisador em São Paulo.
 
 ## Interesses de pesquisa
 
-<!-- Revise esta lista -->
 - Infecção e Sepse
 - Neurointensivismo
 - Suporte orgânico ao paciente crítico: VM, ECMO, TSR
