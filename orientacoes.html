@@ -90,9 +90,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-subtitle','listing-description','listing-programa','listing-papel','listing-date',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-subtitle','listing-description','listing-programa','listing-papel','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-title-sort'] }],
       
-      searchColumns: [],
+      searchColumns: ["listing-title","listing-subtitle","listing-description","listing-programa","listing-papel","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -426,18 +426,170 @@ window.Quarto = {
 <section id="em-andamento" class="level2">
 <h2 class="anchored" data-anchor-id="em-andamento">Em andamento</h2>
 <div id="listing-andamento" class="quarto-listing quarto-listing-container-table">
-<table class="quarto-listing-table table caption-top">
+<table class="quarto-listing-table table">
 <thead>
-<tr class="header">
-<th data-quarto-table-cell-role="th">Aluno(a)</th>
-<th data-quarto-table-cell-role="th">Nível</th>
-<th data-quarto-table-cell-role="th">Projeto</th>
-<th data-quarto-table-cell-role="th">Programa</th>
-<th data-quarto-table-cell-role="th">Papel</th>
-<th data-quarto-table-cell-role="th">Início</th>
+<tr>
+
+<th>
+Aluno(a)
+</th>
+
+<th>
+Nível
+</th>
+
+<th>
+Projeto
+</th>
+
+<th>
+Programa
+</th>
+
+<th>
+Papel
+</th>
+
+<th>
+Início
+</th>
+
 </tr>
 </thead>
 <tbody class="list">
+
+<tr data-index="0" data-categories="ZW0lMjBhbmRhbWVudG8=" data-listing-title-sort="Lívia Maria Garcia Melro">
+<td>
+<span class="listing-title">Lívia Maria Garcia Melro</span>
+</td>
+<td>
+<span class="listing-subtitle">Doutorado</span>
+</td>
+<td>
+<span class="listing-description">Associação entre o balanço hídrico acumulado e desfechos de pacientes críticos: uma subanálise do estudo BaSICS</span>
+</td>
+<td>
+<span class="listing-programa">Medicina Translacional, UNIFESP</span>
+</td>
+<td>
+<span class="listing-papel">Orientador</span>
+</td>
+<td>
+<span class="listing-date">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="1" data-categories="ZW0lMjBhbmRhbWVudG8=" data-listing-title-sort="Larissa Bianchini">
+<td>
+<span class="listing-title">Larissa Bianchini</span>
+</td>
+<td>
+<span class="listing-subtitle">Doutorado</span>
+</td>
+<td>
+<span class="listing-description">Caracterização epidemiológica do processo de triagem e admissão em UTI de casos não-eletivos no Instituto Central do Hospital das Clínicas de São Paulo: coorte retrospectiva</span>
+</td>
+<td>
+<span class="listing-programa">Ciências Médicas, USP</span>
+</td>
+<td>
+<span class="listing-papel">Orientador</span>
+</td>
+<td>
+<span class="listing-date">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="2" data-categories="ZW0lMjBhbmRhbWVudG8=" data-listing-title-sort="Victor Paro da Cunha">
+<td>
+<span class="listing-title">Victor Paro da Cunha</span>
+</td>
+<td>
+<span class="listing-subtitle">Doutorado</span>
+</td>
+<td>
+<span class="listing-description">Associação entre variações agudas da pressão arterial e desfechos de pacientes neurocríticos submetidos à intubação orotraqueal de emergência</span>
+</td>
+<td>
+<span class="listing-programa">Ciências Médicas, USP</span>
+</td>
+<td>
+<span class="listing-papel">Orientador</span>
+</td>
+<td>
+<span class="listing-date">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="3" data-categories="ZW0lMjBhbmRhbWVudG8=" data-listing-title-sort="Paulo Marcelo Pontes Gomes de Matos">
+<td>
+<span class="listing-title">Paulo Marcelo Pontes Gomes de Matos</span>
+</td>
+<td>
+<span class="listing-subtitle">Doutorado</span>
+</td>
+<td>
+<span class="listing-description">Associação do uso precoce de antibióticos com o desenvolvimento de pneumonia associada à ventilação mecânica invasiva em pacientes com lesão cerebral aguda</span>
+</td>
+<td>
+<span class="listing-programa">Ciências Médicas, USP</span>
+</td>
+<td>
+<span class="listing-papel">Orientador</span>
+</td>
+<td>
+<span class="listing-date">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="4" data-categories="ZW0lMjBhbmRhbWVudG8=" data-listing-title-sort="Luis Carlos Maia Cardoso Junior">
+<td>
+<span class="listing-title">Luis Carlos Maia Cardoso Junior</span>
+</td>
+<td>
+<span class="listing-subtitle">Doutorado</span>
+</td>
+<td>
+<span class="listing-description">Efeitos metabólicos, respiratórios, hemodinâmicos e cerebrais da hipoxemia permissiva versus normoxemia em um modelo animal de síndrome do desconforto respiratório agudo</span>
+</td>
+<td>
+<span class="listing-programa">Ciências Médicas, USP</span>
+</td>
+<td>
+<span class="listing-papel">Orientador</span>
+</td>
+<td>
+<span class="listing-date">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="5" data-categories="ZW0lMjBhbmRhbWVudG8=" data-listing-title-sort="Vinicius Zofoli de Oliveira">
+<td>
+<span class="listing-title">Vinicius Zofoli de Oliveira</span>
+</td>
+<td>
+<span class="listing-subtitle">Mestrado</span>
+</td>
+<td>
+<span class="listing-description">Características clínicas, uso de recursos e desfechos clínicos de pacientes submetidos à terapia substitutiva renal em unidades de terapia intensiva brasileiras</span>
+</td>
+<td>
+<span class="listing-programa">Ciências Médicas, IDOR</span>
+</td>
+<td>
+<span class="listing-papel">Orientador</span>
+</td>
+<td>
+<span class="listing-date">&nbsp;</span>
+</td>
+
+</tr>
+
 </tbody>
 </table>
 <div class="listing-no-matching d-none">Sem itens correspondentes</div>
@@ -478,29 +630,7 @@ Defesa
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Y29uY2x1JUMzJUFEZGE=" data-listing-title-sort="Renato Daltro de Oliveira">
-<td>
-<span class="listing-title">Renato Daltro de Oliveira</span>
-</td>
-<td>
-<span class="listing-subtitle">Doutorado</span>
-</td>
-<td>
-<span class="listing-description">&nbsp;</span>
-</td>
-<td>
-<span class="listing-programa">Oncologia, A.C. Camargo Cancer Center</span>
-</td>
-<td>
-<span class="listing-papel">Coorientador</span>
-</td>
-<td>
-<span class="listing-date">&nbsp;</span>
-</td>
-
-</tr>
-
-<tr data-index="1" data-categories="Y29uY2x1JUMzJUFEZGE=" data-listing-date-sort="1767225600000" data-listing-title-sort="Gabriel Afonso Dutra Kreling">
+<tr data-index="0" data-categories="Y29uY2x1JUMzJUFEZGE=" data-listing-date-sort="1767225600000" data-listing-title-sort="Gabriel Afonso Dutra Kreling">
 <td>
 <span class="listing-title">Gabriel Afonso Dutra Kreling</span>
 </td>
@@ -522,7 +652,7 @@ Defesa
 
 </tr>
 
-<tr data-index="2" data-categories="Y29uY2x1JUMzJUFEZGE=" data-listing-date-sort="1767225600000" data-listing-title-sort="Yuri de Albuquerque Pessoa dos Santos">
+<tr data-index="1" data-categories="Y29uY2x1JUMzJUFEZGE=" data-listing-date-sort="1767225600000" data-listing-title-sort="Yuri de Albuquerque Pessoa dos Santos">
 <td>
 <span class="listing-title">Yuri de Albuquerque Pessoa dos Santos</span>
 </td>
@@ -537,6 +667,28 @@ Defesa
 </td>
 <td>
 <span class="listing-papel">Orientador</span>
+</td>
+<td>
+<span class="listing-date">2026</span>
+</td>
+
+</tr>
+
+<tr data-index="2" data-categories="Y29uY2x1JUMzJUFEZGE=" data-listing-date-sort="1767225600000" data-listing-title-sort="Renato Daltro de Oliveira">
+<td>
+<span class="listing-title">Renato Daltro de Oliveira</span>
+</td>
+<td>
+<span class="listing-subtitle">Doutorado</span>
+</td>
+<td>
+<span class="listing-description">&nbsp;</span>
+</td>
+<td>
+<span class="listing-programa">Oncologia, Fundação Antônio Prudente</span>
+</td>
+<td>
+<span class="listing-papel">Coorientador</span>
 </td>
 <td>
 <span class="listing-date">2026</span>
