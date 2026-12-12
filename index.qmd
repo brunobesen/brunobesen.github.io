@@ -13,12 +13,15 @@ about:
     - icon: mortarboard
       text: Lattes
       href: https://busca-cv-lattes.cnpq.br/curriculo/4035453966348800
+      target: _blank
     - icon: journal-text
       text: Google Scholar
       href: https://scholar.google.com/citations?user=jXc_cL0AAAAJ&hl=pt-BR
+      target: _blank
     - icon: person-badge
       text: ORCID
       href: https://orcid.org/0000-0002-3516-9696
+      target: _blank
 ---
 
 Sou médico especialista em Medicina Intensiva.
