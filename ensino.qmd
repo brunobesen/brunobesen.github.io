@@ -1,0 +1,14 @@
+---
+title: "Ensino"
+listing:
+  contents: disciplinas.yml
+  type: table
+  sort: "date desc"
+  fields: [date, title, subtitle, description]
+  field-display-names:
+    date: "Ano"
+    title: "Disciplina"
+    subtitle: "Nível"
+    description: "Curso"
+  date-format: "YYYY"
+---

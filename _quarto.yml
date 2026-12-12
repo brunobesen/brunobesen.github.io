@@ -1,0 +1,32 @@
+project:
+  type: website
+
+lang: pt-BR
+
+website:
+  title: "Bruno Besen"
+  site-url: https://brunobesen.github.io
+  navbar:
+    left:
+      - href: index.qmd
+        text: Início
+      - pesquisa.qmd
+      # Descomente as linhas abaixo quando preencher os arquivos .yml correspondentes:
+      # - ensino.qmd
+      # - palestras.qmd
+      # - orientacoes.qmd
+      - cv.qmd
+    right:
+      - icon: envelope
+        href: mailto:brunobesen@gmail.com
+      - text: ORCID
+        href: https://orcid.org/0000-0002-3516-9696
+  page-footer:
+    center: "© 2026 Bruno Adler Maccagnan Pinheiro Besen · Feito com Quarto"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    toc: false

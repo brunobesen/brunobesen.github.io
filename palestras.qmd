@@ -1,0 +1,13 @@
+---
+title: "Palestras"
+listing:
+  contents: palestras.yml
+  type: table
+  sort: "date desc"
+  fields: [date, title, subtitle]
+  field-display-names:
+    date: "Data"
+    title: "Título"
+    subtitle: "Evento"
+  date-format: "DD/MM/YYYY"
+---

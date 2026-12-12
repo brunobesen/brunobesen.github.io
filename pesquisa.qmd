@@ -1,0 +1,14 @@
+---
+title: "Pesquisa"
+bibliography: refs.bib
+csl: associacao-brasileira-de-normas-tecnicas.csl
+nocite: |
+  @*
+---
+
+Minha pesquisa trata de medicina intensiva. A lista completa e sempre atualizada também está no [Google Scholar](https://scholar.google.com/citations?user=jXc_cL0AAAAJ&hl=pt-BR) e no [ORCID](https://orcid.org/0000-0002-3516-9696).
+
+## Publicações
+
+::: {#refs}
+:::

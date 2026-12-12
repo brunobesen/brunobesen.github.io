@@ -1,0 +1,11 @@
+---
+title: "Currículo"
+---
+
+O currículo completo está na [Plataforma Lattes](https://busca-cv-lattes.cnpq.br/curriculo/4035453966348800){.btn .btn-primary}.
+
+<!-- Para mostrar um CV em PDF: envie files/cv.pdf e apague as marcas de comentário abaixo.
+[Baixar CV (PDF)](files/cv.pdf){.btn .btn-outline-primary}
+
+<embed src="files/cv.pdf" type="application/pdf" width="100%" height="900px" />
+-->
