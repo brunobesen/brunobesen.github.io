@@ -37,11 +37,17 @@ listing:
     sort-ui: false
 ---
 
-Oriento alunos de iniciação científica, mestrado e doutorado em medicina intensiva, com foco em epidemiologia e desfechos do paciente crítico, infecções relacionadas à assistência, ventilação mecânica e métodos de pesquisa clínica.
+Oriento alunos de iniciação científica, mestrado e doutorado em temas relacionados à Medicina Intensiva. Essas orientações são relacionadas às linhas de pesquisa em que atuo no momento. /
+
+Do ponto de vista metodológico, elas podem incluir: /
+- Estudos fisiológicos / mecanísticos em pacientes críticos com tamanhos de amostra pequenos;
+- Estudos observacionais para estudos prognósticos, diagnósticos e de inferência causal;
+- Ensaios clínicos randomizados;
+- Projetos de síntese de evidência envolvendo revisões sistemáticas com meta-análise ou revisões de escopo.
 
 ::: {.callout-tip}
 ## Interesse em ser orientado(a)?
-Envie um e-mail para [brunobesen@gmail.com](mailto:brunobesen@gmail.com) com seu currículo Lattes e um parágrafo sobre o tema que gostaria de estudar.
+Envie um e-mail para [bruno.besen@unifesp.br](mailto:bruno.besen@unifesp.br) com seu currículo Lattes e um parágrafo sobre o tema que gostaria de estudar.
 :::
 
 ## Em andamento
