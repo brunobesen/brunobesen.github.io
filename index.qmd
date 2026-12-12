@@ -1,6 +1,6 @@
 ---
-title: "Bruno Adler Maccagnan Pinheiro Besen"
-subtitle: "Médico intensivista · Professor Adjunto, Escola Paulista de Medicina (UNIFESP)"
+title: "Prof. Bruno Besen"
+subtitle: "Médico especialista em Medicina Intensiva · Professor Adjunto, Escola Paulista de Medicina (UNIFESP) · Pesquisador"
 image: foto.jpg
 image-shape: rounded
 image-width: 15em
@@ -9,7 +9,7 @@ about:
   links:
     - icon: envelope
       text: E-mail
-      href: mailto:brunobesen@gmail.com
+      href: mailto:bruno.besen@unifesp.br
     - icon: mortarboard
       text: Lattes
       href: https://busca-cv-lattes.cnpq.br/curriculo/4035453966348800
@@ -28,10 +28,12 @@ Sou médico intensivista, professor e pesquisador em São Paulo.
 - Professor Adjunto, Disciplina de Medicina Intensiva, Escola Paulista de Medicina, Universidade Federal de São Paulo
 - Pesquisador, Terapia Intensiva, Instituto D'Or de Ensino e Pesquisa (IDOR), São Paulo
 - Pesquisador, Hospital Sírio-Libanês, São Paulo
+- Médico intensivista, Hospital A.C. Camargo Cancer Center, São Paulo
 
 ## Interesses de pesquisa
 
 <!-- Revise esta lista -->
-- Sepse e ressuscitação volêmica
-- Ventilação mecânica
-- Epidemiologia e qualidade em terapia intensiva
+- Infecção e Sepse
+- Neurointensivismo
+- Suporte orgânico ao paciente crítico: VM, ECMO, TSR
+- Manejo da via aérea no paciente crítico
