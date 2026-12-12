@@ -1,15 +1,55 @@
 ---
 title: "Orientações"
 listing:
-  contents: orientacoes.yml
-  type: table
-  sort: "date desc"
-  fields: [date, title, subtitle, description, categories]
-  field-display-names:
-    date: "Ano"
-    title: "Aluno(a)"
-    subtitle: "Nível"
-    description: "Trabalho"
-    categories: "Situação"
-  date-format: "YYYY"
+  - id: andamento
+    contents: orientacoes.yml
+    include:
+      categories: "em andamento"
+    type: table
+    sort: "date desc"
+    fields: [title, subtitle, description, programa, papel, date]
+    field-display-names:
+      title: "Aluno(a)"
+      subtitle: "Nível"
+      description: "Projeto"
+      programa: "Programa"
+      papel: "Papel"
+      date: "Início"
+    date-format: "YYYY"
+    filter-ui: false
+    sort-ui: false
+  - id: concluidas
+    contents: orientacoes.yml
+    include:
+      categories: "concluída"
+    type: table
+    sort: "date desc"
+    fields: [title, subtitle, description, programa, papel, date]
+    field-display-names:
+      title: "Aluno(a)"
+      subtitle: "Nível"
+      description: "Trabalho"
+      programa: "Programa"
+      papel: "Papel"
+      date: "Defesa"
+    date-format: "YYYY"
+    filter-ui: false
+    sort-ui: false
 ---
+
+Oriento alunos de iniciação científica, mestrado e doutorado em medicina intensiva, com foco em epidemiologia e desfechos do paciente crítico, infecções relacionadas à assistência, ventilação mecânica e métodos de pesquisa clínica.
+
+::: {.callout-tip}
+## Interesse em ser orientado(a)?
+Envie um e-mail para [brunobesen@gmail.com](mailto:brunobesen@gmail.com) com seu currículo Lattes e um parágrafo sobre o tema que gostaria de estudar.
+:::
+
+## Em andamento
+
+::: {#andamento}
+:::
+
+## Concluídas
+
+::: {#concluidas}
+:::

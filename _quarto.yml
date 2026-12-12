@@ -15,12 +15,13 @@ website:
       # - ensino.qmd
       # - palestras.qmd
       - orientacoes.qmd
-      - cv.qmdx
+      - cv.qmd
     right:
       - icon: envelope
         href: mailto:brunobesen@gmail.com
       - text: ORCID
         href: https://orcid.org/0000-0002-3516-9696
+        target: _blank
   page-footer:
     center: "© 2026 Bruno Adler Maccagnan Pinheiro Besen · Feito com Quarto"
 
@@ -30,3 +31,5 @@ format:
       light: cosmo
       dark: darkly
     toc: false
+    link-external-newwindow: true
+    link-external-filter: '^(?:http:|https:)\/\/brunobesen\.github\.io\/'
