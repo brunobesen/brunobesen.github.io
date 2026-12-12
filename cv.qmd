@@ -2,6 +2,13 @@
 title: "Currículo"
 ---
 
+**Formação Acadêmica:**
+Médico formado pela Universidade Federal de Santa Catarina em Dezembro de 2009
+Residência Médica em Clínica Médica pela Universidade de São Paulo, concluída em Janeiro de 2012
+Residência Médica em Medicina Intensiva pela Universidade de São Paulo, concluída em Fevereiro de 2015
+Doutorado em Ciências, programa de Ciências Médicas, pela Universidade de São Paulo, concluído em Agosto de 2021
+*MSc Clinical Trials, London School of Hygiene and Tropical Medicine*, concluído em Novembro de 2026
+
 O currículo completo está na [Plataforma Lattes](https://busca-cv-lattes.cnpq.br/curriculo/4035453966348800){.btn .btn-primary}.
 
 <!-- Para mostrar um CV em PDF: envie cv.pdf e apague as marcas de comentário abaixo.
