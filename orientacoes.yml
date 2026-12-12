@@ -29,7 +29,55 @@
 - title: "Renato Daltro de Oliveira"
   subtitle: "Doutorado"
   description: ""   # título da tese
-  programa: "Oncologia, A.C. Camargo Cancer Center"
+  programa: "Oncologia, Fundação Antônio Prudente"
   papel: "Coorientador"
-  # date: AAAA-01-01   # ano da defesa: tire o # do início desta linha e troque AAAA pelo ano
+  date: 2026-01-01   # ano da defesa: tire o # do início desta linha e troque AAAA pelo ano
   categories: [concluída]
+
+- title: "Lívia Maria Garcia Melro"
+  subtitle: "Doutorado"
+  description: "Associação entre o balanço hídrico acumulado e desfechos de pacientes críticos: uma subanálise do estudo BaSICS"
+  programa: "Medicina Translacional, UNIFESP"
+  papel: "Orientador"
+  # date: 2026-01-01   # ano da defesa: tire o # do início desta linha e troque AAAA pelo ano
+  categories: [em andamento]
+
+- title: "Larissa Bianchini"
+  subtitle: "Doutorado"
+  description: "Caracterização epidemiológica do processo de triagem e admissão em UTI de casos não-eletivos no Instituto Central do Hospital das Clínicas de São Paulo: coorte retrospectiva"
+  programa: "Ciências Médicas, USP"
+  papel: "Orientador"
+  # date: 2026-01-01   # ano da defesa: tire o # do início desta linha e troque AAAA pelo ano
+  categories: [em andamento]
+
+- title: "Victor Paro da Cunha"
+  subtitle: "Doutorado"
+  description: "Associação entre variações agudas da pressão arterial e desfechos de pacientes neurocríticos submetidos à intubação  orotraqueal de emergência"
+  programa: "Ciências Médicas, USP"
+  papel: "Orientador"
+  # date: 2026-01-01   # ano da defesa: tire o # do início desta linha e troque AAAA pelo ano
+  categories: [em andamento]
+
+- title: "Paulo Marcelo Pontes Gomes de Matos"
+  subtitle: "Doutorado"
+  description: "Associação do uso precoce de antibióticos com o desenvolvimento de pneumonia associada à ventilação mecânica invasiva em pacientes com lesão cerebral aguda"
+  programa: "Ciências Médicas, USP"
+  papel: "Orientador"
+  # date: 2026-01-01   # ano da defesa: tire o # do início desta linha e troque AAAA pelo ano
+  categories: [em andamento]
+
+- title: "Luis Carlos Maia Cardoso Junior"
+  subtitle: "Doutorado"
+  description: "Efeitos metabólicos, respiratórios, hemodinâmicos e cerebrais da hipoxemia permissiva versus normoxemia em um modelo animal de síndrome do desconforto respiratório agudo"
+  programa: "Ciências Médicas, USP"
+  papel: "Orientador"
+  # date: 2026-01-01   # ano da defesa: tire o # do início desta linha e troque AAAA pelo ano
+  categories: [em andamento]
+
+- title: "Vinicius Zofoli de Oliveira"
+  subtitle: "Mestrado"
+  description: "Características clínicas, uso de recursos e desfechos clínicos de pacientes submetidos à terapia substitutiva renal em unidades de terapia intensiva brasileiras"
+  programa: "Ciências Médicas, IDOR"
+  papel: "Orientador"
+  # date: 2026-01-01   # ano da defesa: tire o # do início desta linha e troque AAAA pelo ano
+  categories: [em andamento]
