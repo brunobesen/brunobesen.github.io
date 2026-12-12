@@ -1,7 +1,35 @@
-# Um(a) orientando(a) por bloco. Exemplo:
-# - title: "Nome do(a) aluno(a)"
-#   subtitle: "Mestrado"
-#   description: "Título da dissertação"
-#   date: 2027-01-01
-#   categories: [em andamento]
-[]
+# ORIENTAÇÕES
+# Um(a) orientando(a) por bloco. Para acrescentar, copie um bloco inteiro e troque os dados.
+#
+# title:       nome do(a) aluno(a)
+# subtitle:    nível (Iniciação Científica, Mestrado, Doutorado, Pós-doutorado, Residência)
+# description: título do trabalho
+# programa:    programa de pós-graduação / instituição
+# papel:       Orientador ou Coorientador
+# date:        ano de início (em andamento) ou de conclusão (concluídas), no formato AAAA-MM-DD
+# categories:  [em andamento] ou [concluída]  -> quando o aluno defender, troque para [concluída] e atualize a data
+# path:        (opcional) link para a tese/dissertação no repositório da universidade
+
+- title: "Gabriel Afonso Dutra Kreling"
+  subtitle: "Doutorado"
+  description: "Avaliação da relação entre doença crítica persistente e infecções relacionadas à assistência à saúde: uma análise secundária do estudo IMPACTO-MR"
+  programa: "Ciências Médicas, USP"
+  papel: "Orientador"
+  date: 2026-01-01
+  categories: [concluída]
+
+- title: "Yuri de Albuquerque Pessoa dos Santos"
+  subtitle: "Doutorado"
+  description: "Efeitos ventilatórios, metabólicos e hemodinâmicos da terapia renal substitutiva contínua com solução afluente contendo 60 mEq/L de bicarbonato em comparação a 40 mEq/L associada à remoção de CO2 em modelo experimental de lesão renal aguda grave e hipoventilação com alvo de pH: estudo randomizado e controlado"
+  programa: "Ciências Médicas, USP"
+  papel: "Orientador"
+  date: 2026-01-01
+  categories: [concluída]
+
+- title: "Renato Daltro de Oliveira"
+  subtitle: "Doutorado"
+  description: ""   # título da tese
+  programa: "Oncologia, A.C. Camargo Cancer Center"
+  papel: "Coorientador"
+  # date: AAAA-01-01   # ano da defesa: tire o # do início desta linha e troque AAAA pelo ano
+  categories: [concluída]
