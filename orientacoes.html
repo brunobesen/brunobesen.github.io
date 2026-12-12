@@ -112,9 +112,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-subtitle','listing-description','listing-programa','listing-papel','listing-date',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-subtitle','listing-description','listing-programa','listing-papel','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-title-sort'] },{ data: ['listing-date-sort'] }],
       
-      searchColumns: [],
+      searchColumns: ["listing-title","listing-subtitle","listing-description","listing-programa","listing-papel","listing-date","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -445,18 +445,104 @@ window.Quarto = {
 <section id="concluídas" class="level2">
 <h2 class="anchored" data-anchor-id="concluídas">Concluídas</h2>
 <div id="listing-concluidas" class="quarto-listing quarto-listing-container-table">
-<table class="quarto-listing-table table caption-top">
+<table class="quarto-listing-table table">
 <thead>
-<tr class="header">
-<th data-quarto-table-cell-role="th">Aluno(a)</th>
-<th data-quarto-table-cell-role="th">Nível</th>
-<th data-quarto-table-cell-role="th">Trabalho</th>
-<th data-quarto-table-cell-role="th">Programa</th>
-<th data-quarto-table-cell-role="th">Papel</th>
-<th data-quarto-table-cell-role="th">Defesa</th>
+<tr>
+
+<th>
+Aluno(a)
+</th>
+
+<th>
+Nível
+</th>
+
+<th>
+Trabalho
+</th>
+
+<th>
+Programa
+</th>
+
+<th>
+Papel
+</th>
+
+<th>
+Defesa
+</th>
+
 </tr>
 </thead>
 <tbody class="list">
+
+<tr data-index="0" data-categories="Y29uY2x1JUMzJUFEZGE=" data-listing-title-sort="Renato Daltro de Oliveira">
+<td>
+<span class="listing-title">Renato Daltro de Oliveira</span>
+</td>
+<td>
+<span class="listing-subtitle">Doutorado</span>
+</td>
+<td>
+<span class="listing-description">&nbsp;</span>
+</td>
+<td>
+<span class="listing-programa">Oncologia, A.C. Camargo Cancer Center</span>
+</td>
+<td>
+<span class="listing-papel">Coorientador</span>
+</td>
+<td>
+<span class="listing-date">&nbsp;</span>
+</td>
+
+</tr>
+
+<tr data-index="1" data-categories="Y29uY2x1JUMzJUFEZGE=" data-listing-date-sort="1767225600000" data-listing-title-sort="Gabriel Afonso Dutra Kreling">
+<td>
+<span class="listing-title">Gabriel Afonso Dutra Kreling</span>
+</td>
+<td>
+<span class="listing-subtitle">Doutorado</span>
+</td>
+<td>
+<span class="listing-description">Avaliação da relação entre doença crítica persistente e infecções relacionadas à assistência à saúde: uma análise secundária do estudo IMPACTO-MR</span>
+</td>
+<td>
+<span class="listing-programa">Ciências Médicas, USP</span>
+</td>
+<td>
+<span class="listing-papel">Orientador</span>
+</td>
+<td>
+<span class="listing-date">2026</span>
+</td>
+
+</tr>
+
+<tr data-index="2" data-categories="Y29uY2x1JUMzJUFEZGE=" data-listing-date-sort="1767225600000" data-listing-title-sort="Yuri de Albuquerque Pessoa dos Santos">
+<td>
+<span class="listing-title">Yuri de Albuquerque Pessoa dos Santos</span>
+</td>
+<td>
+<span class="listing-subtitle">Doutorado</span>
+</td>
+<td>
+<span class="listing-description">Efeitos ventilatórios, metabólicos e hemodinâmicos da terapia renal substitutiva contínua com solução afluente contendo 60 mEq/L de bicarbonato em comparação a 40 mEq/L associada à remoção de CO2 em modelo experimental de lesão renal aguda grave e hipoventilação com alvo de pH: estudo randomizado e controlado</span>
+</td>
+<td>
+<span class="listing-programa">Ciências Médicas, USP</span>
+</td>
+<td>
+<span class="listing-papel">Orientador</span>
+</td>
+<td>
+<span class="listing-date">2026</span>
+</td>
+
+</tr>
+
 </tbody>
 </table>
 <div class="listing-no-matching d-none">Sem itens correspondentes</div>
