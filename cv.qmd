@@ -10,6 +10,31 @@ title: "Currículo"
 - Doutorado em Ciências, programa de Ciências Médicas, pela Universidade de São Paulo, concluído em Agosto de 2021 \
 - *MSc Clinical Trials, London School of Hygiene and Tropical Medicine*, concluído em Novembro de 2026 \
 
+## Atuação Profissional:
+### Disciplina de Medicina Intensiva, Escola Paulista de Medicina, UNIFESP
+- Professor da disciplina de Medicina Intensiva, 4o ano da Graduação em Medicina
+- Professor do estágio em Medicina Intensiva, 6o ano da Graduação em Medicina
+- Orientador do PPG em Medicina Translacional, Escola Paulista de Medicina, UNIFESP
+
+### Departamento de Terapia Intensiva, Hospital A.C. Camargo Cancer Center
+- Médico intensivista plantonista
+
+### Instituto D'Or de Ensino e Pesquisa, São Paulo
+- Pesquisador, área de Terapia Intensiva
+
+### Hospital Sírio-Libanês, São Paulo
+- Pesquisador, Diretoria de Compromisso Social, projetos PROADI-SUS
+
+## Atuação Associativa:
+- Diretoria da Sociedade Paulista de Terapia Intensiva (SOPATI), 1o secretário, 2022-2023
+- Diretoria da Sociedade Paulista de Terapia Intensiva (SOPATI), Diretor Científico, 2026-2027
+- Diretoria da Sociedade Paulista de Terapia Intensiva (SOPATI), Presidente Futuro, 2028-2029
+- Comissão de Formação do Intensivista (COFI), Associação de Medicina Intensiva Brasileira (AMIB)
+  - Membro da comissão (2024-2025)
+  - Presidente da comissão (2026-2027)
+- Comitê de Sepse e Infecção, Associação de Medicina Intensiva Brasileira (AMIB), 2020-2021
+- Presidente do grupo *Early Career* INOVA, Associação de Medicina Intensiva Brasileira (AMIB), 2020-2021
+
 O currículo completo está na [Plataforma Lattes](https://busca-cv-lattes.cnpq.br/curriculo/4035453966348800){.btn .btn-primary}.
 
 <!-- Para mostrar um CV em PDF: envie cv.pdf e apague as marcas de comentário abaixo.
