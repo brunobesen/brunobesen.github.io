@@ -15,9 +15,10 @@ title: "Currículo"
 - Professor da disciplina de Medicina Intensiva, 4o ano da Graduação em Medicina
 - Professor do estágio em Medicina Intensiva, 6o ano da Graduação em Medicina
 - Orientador do PPG em Medicina Translacional, Escola Paulista de Medicina, UNIFESP
+- Médico intensivista e coordenador da UTI, Setor de Terapia Intensiva, Hospital São Paulo
 
 ### Departamento de Terapia Intensiva, Hospital A.C. Camargo Cancer Center
-- Médico intensivista plantonista
+- Médico intensivista
 
 ### Instituto D'Or de Ensino e Pesquisa, São Paulo
 - Pesquisador, área de Terapia Intensiva
@@ -34,6 +35,10 @@ title: "Currículo"
   - Presidente da comissão (2026-2027)
 - Comitê de Sepse e Infecção, Associação de Medicina Intensiva Brasileira (AMIB), 2020-2021
 - Presidente do grupo *Early Career* INOVA, Associação de Medicina Intensiva Brasileira (AMIB), 2020-2021
+
+## Atuação em corpos editoriais:
+- Editor do Journal of Parenteral and Enteral Nutrition (2024-2025), American Society of Parenteral and Enteral Nutrition (ASPEN)
+- Editor de seção (Hemodynamics & Cardiovascular) da Intensive Care Medicine experimental (ICMx) (2021-2026), European Society of Intensive Care Medicine (ESICM)
 
 O currículo completo está na [Plataforma Lattes](https://busca-cv-lattes.cnpq.br/curriculo/4035453966348800){.btn .btn-primary}.
 
